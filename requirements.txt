@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+PyMuPDF
+supabase
+sentence-transformers
+python-dotenv
+requests
